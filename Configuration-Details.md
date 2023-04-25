@@ -32,6 +32,21 @@ ext_settings:
       - '4009'
       - '3506'
   ...
+  'cxx': # C++ (GCC)
+    submit_lang:
+      - '4003'
+      - '3003'
+    test_cmd:
+      default: '"{dir}/{base}"'
+      windows: '"{dir}/{base}.exe"'
+  ...
+  'rb': # Ruby
+    submit_lang:
+      - '4049'
+      - '3024'
+    test_cmd:
+      default: 'ruby "{dir}/{base}.rb"'
+  ...
   'vb': # Visual Basic (Mono)
     submit_lang:
       - '4058'
