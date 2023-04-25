@@ -1,5 +1,3 @@
-# Configuration details
-
 ## Configuration file
 
 You can specify AtCoderFriends settings  
