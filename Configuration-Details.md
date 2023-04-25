@@ -143,13 +143,13 @@ ext_settings:
 | Setting | Description  | Default |
 |---------|--------------|---------|
 |file_ext |File extension|rb       |
-|template (formerly default_template)|Template file path|[/templates/ruby_builtin.rb.erb](https://github.com/nejiko96/at_coder_friends/blob/master/templates/ruby_builtin.rb.erb)|
+|template<br>(formerly default_template)|Template file path|[/templates/ruby_builtin.rb.erb](https://github.com/nejiko96/at_coder_friends/blob/master/templates/ruby_builtin.rb.erb)|
 
 ### Settings for CxxBuiltin generator
 | Setting | Description  | Default |
 |---------|--------------|---------|
 |file_ext |File extension|cxx      |
-|template (formerly default_template)|Template file path|[/templates/cxx_builtin.cxx.erb](https://github.com/nejiko96/at_coder_friends/blob/master/templates/cxx_builtin.cxx.erb)|
+|template<br>(formerly default_template)|Template file path|[/templates/cxx_builtin.cxx.erb](https://github.com/nejiko96/at_coder_friends/blob/master/templates/cxx_builtin.cxx.erb)|
 
 ### Settings for CBuiltin generator
 | Setting | Description  | Default |
