@@ -79,21 +79,20 @@ ext_settings:
   For example, if ```RubyAlt``` is specified as generator name,  
   following plugin will be used:
   
-    |                 |                                                   |
-    |-----------------|---------------------------------------------------|
-    |Gem Name         |```at_coder_friends-generator-ruby_alt```          |
-    |Require Statement|```require 'at_coder_friends/generator/ruby_alt'```|
-    |Main Class Name  |```AtCoderFriends::Generator::RubyAlt```           |
+  |                 |                                                   |
+  |-----------------|---------------------------------------------------|
+  |Gem Name         |```at_coder_friends-generator-ruby_alt```          |
+  |Require Statement|```require 'at_coder_friends/generator/ruby_alt'```|
+  |Main Class Name  |```AtCoderFriends::Generator::RubyAlt```           |
   
   [search generator in GitHub](https://github.com/search?q=at_coder_friends-generator)
 
-　 The same generator can be used multiple times
-   by adding suffix starts with underscore to the class name,
-   such as "AnyBuiltin_1" or "AnyBuiltin_JS".
-
-  「AnyBuiltin_1」「AnyBuiltin_JS」のように
-  クラス名にアンダースコアで始まるサフィックスを付加すると
-  同じジェネレータを設定を変えて複数回指定することができます
+  The same generator can be used multiple times  
+  by adding suffix starts with underscore to the class name,  
+  such as "AnyBuiltin_1" or "AnyBuiltin_JS".  
+  「AnyBuiltin_1」「AnyBuiltin_JS」のように  
+  クラス名にアンダースコアで始まるサフィックスを付加すると  
+  同じジェネレータを設定を変えて複数回指定することができます  
 
 - generator_settings
   - _(generator name)_  
