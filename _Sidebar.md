@@ -1,6 +1,7 @@
 # Sidebar
 
-## [Home](https://github.com/nejiko96/at_coder_friends/wiki/Home)
+## Base
+* **[Home](https://github.com/nejiko96/at_coder_friends/wiki/Home)**
 
 ## Configuration
 * **[Configuration details (en)](https://github.com/nejiko96/at_coder_friends/wiki/Configuration-details)**
@@ -8,4 +9,5 @@
 * **[Built-in generators](https://github.com/nejiko96/at_coder_friends/wiki/Built-in-generators)**
 * **[Language ID list](https://github.com/nejiko96/at_coder_friends/wiki/Language-id-list)**
 
-## [Customizing editor](https://github.com/nejiko96/at_coder_friends/wiki/Customizing-editor)
+## Advanced
+* **[Customizing editor](https://github.com/nejiko96/at_coder_friends/wiki/Customizing-editor)**
