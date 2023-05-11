@@ -76,8 +76,8 @@ ext_settings:
     [search generator in GitHub](https://github.com/search?q=at_coder_friends-generator)
 
   - Same generator with different settings can be specified   
-    by adding suffix starts with underscore to the class name,  
-    such as "AnyBuiltin_1" or "AnyBuiltin_JS".
+    by adding suffix that starts with an underscore to the class name,  
+    such as `AnyBuiltin_1` or `AnyBuiltin_JS`.
 
 - `generator_settings`
   - _(generator name)_  
@@ -122,47 +122,49 @@ ext_settings:
 
 ## Examples of overwriting settings
 
-- Use only Ruby source generator
-  ```YAML
-  generators:
-    - RubyBuiltin
-  ```
-- Do not use source generator
-  ```YAML
-  generators: ~
-  ```
-- change C++ source template
-  ```YAML
-  generator_settings:
-    CxxBuiltin:
-      default_template: /path/to/template
-  ```
+1.  Use only Ruby generator
+    ```YAML
+    generators:
+      - RubyBuiltin
+    ```
 
-- Test .py with local Python
-  ```YAML
-  ext_settings:
-    'py':
-      test_cmd:
-        default: 'python "{dir}/{base}.py"'
-  ```
+1.  Do not use code generator
+    ```YAML
+    generators: ~
+    ```
 
-- Test .rb with "Custom Test" page
-  ```YAML
-  ext_settings:
-    'rb':
-      test_cmd: ~
-  ```
+1.  change C++ code template
+    ```YAML
+    generator_settings:
+      CxxBuiltin:
+        template: /path/to/template
+    ```
 
-- Add .raku(Raku) settings
-  ```YAML
-  ext_settings:
-    'raku':
-      submit_lang: '4043' # Raku
-  ```
+1.  Test .py with local Python
+    ```YAML
+    ext_settings:
+      'py':
+        test_cmd:
+          default: 'python "{dir}/{base}.py"'
+    ```
 
-- Change submission language of .cxx to C++(Clang)
-  ```YAML
-  ext_settings:
-    'cxx':
-      submit_lang: '4004' # C++(Clang)
-  ```
+1.  Test .rb with "Custom Test" page
+    ```YAML
+    ext_settings:
+      'rb':
+        test_cmd: ~
+    ```
+
+1.  Add .raku(Raku) settings
+    ```YAML
+    ext_settings:
+      'raku':
+        submit_lang: '4043' # Raku
+    ```
+
+1.  Change submission language of .cxx to C++(Clang)
+    ```YAML
+    ext_settings:
+      'cxx':
+        submit_lang: '4004' # C++(Clang)
+    ```

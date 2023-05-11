@@ -122,47 +122,49 @@ ext_settings:
 
 ## 設定変更の例
 
-- Rubyのソースジェネレータのみ使用
-  ```YAML
-  generators:
-    - RubyBuiltin
-  ```
-- ソースジェネレータを使用しない
-  ```YAML
-  generators: ~
-  ```
-- C++のソース雛型を変更
-  ```YAML
-  generator_settings:
-    CxxBuiltin:
-      default_template: /path/to/template
-  ```
+1.  Rubyのジェネレータのみ使用
+    ```YAML
+    generators:
+      - RubyBuiltin
+    ```
 
-- .pyをローカル環境のPythonでテスト
-  ```YAML
-  ext_settings:
-    'py':
-      test_cmd:
-        default: 'python "{dir}/{base}.py"'
-  ```
+1.  ジェネレータを使用しない
+    ```YAML
+    generators: ~
+    ```
 
-- .rb を「コードテスト」ページでテスト
-  ```YAML
-  ext_settings:
-    'rb':
-      test_cmd: ~
-  ```
+1.  C++の雛型を変更
+    ```YAML
+    generator_settings:
+      CxxBuiltin:
+        template: /path/to/template
+    ```
 
-- .raku(Raku)の設定を追加
-  ```YAML
-  ext_settings:
-    'raku':
-      submit_lang: '4043' # Raku
-  ```
+1.  .pyをローカル環境のPythonでテスト
+    ```YAML
+    ext_settings:
+      'py':
+        test_cmd:
+          default: 'python "{dir}/{base}.py"'
+    ```
 
-- .cxxの提出言語をC++(Clang)に変更
-  ```YAML
-  ext_settings:
-    'cxx':
-      submit_lang: '4004' # C++(Clang)
-  ```
+1.  .rb を「コードテスト」ページでテスト
+    ```YAML
+    ext_settings:
+      'rb':
+        test_cmd: ~
+    ```
+
+1.  .raku(Raku)の設定を追加
+    ```YAML
+    ext_settings:
+      'raku':
+        submit_lang: '4043' # Raku
+    ```
+
+1.  .cxxの提出言語をC++(Clang)に変更
+    ```YAML
+    ext_settings:
+      'cxx':
+        submit_lang: '4004' # C++(Clang)
+    ```
