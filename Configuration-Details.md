@@ -115,7 +115,7 @@ ext_settings:
         with the path information of the target file  
         during execution.
         
-        | Variable | Descripton                            |
+        | Variable | Description                            |
         | -------- | ------------------------------------- |
         | {dir}    | the directory name of the file        |
         | {base}   | the file name excluding the extension |
