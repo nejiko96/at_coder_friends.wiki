@@ -1,3 +1,5 @@
+# Configuration details
+
 ## Configuration file
 
 You can specify AtCoderFriends settings  
@@ -47,15 +49,15 @@ ext_settings:
 
 ## Configuration options
 
-- user  
+- `user`  
   AtCoder username  
   If omitted, you are prompted to enter it on the first login.
 
-- password  
+- `password`  
   AtCoder password  
   If omitted, you are prompted to enter it on the first login.
 
-- generators  
+- `generators`  
   A list of class names for source code generators.
 
   - As a Built-in generator, `RubyBuiltin`, `CxxBuiltin`, `CBuiltin` and `AnyBuiltin`  
@@ -77,49 +79,46 @@ ext_settings:
     by adding suffix starts with underscore to the class name,  
     such as "AnyBuiltin_1" or "AnyBuiltin_JS".
 
-- generator_settings
+- `generator_settings`
   - _(generator name)_  
     Settings for each generator  
-    For details, see the manual of each generator.  
+    Refer to the manual of each generator for details.  
     [Settings for built-in generators](https://github.com/nejiko96/at_coder_friends/wiki/Built-in-generators)
 
-- ext_settings  
+- `ext_settings`  
   Extension specific settings
 
   - _'ext'_  
     Target extension name
 
-    - submit_lang  
+    - `submit_lang`  
       Language ID of submission language  
       [List of language IDs](https://github.com/nejiko96/at_coder_friends/wiki/Language-id-list)
 
-    - test_cmd  
+    - `test_cmd`  
       Execution command for test  
       If not set, the test will run using AtCoder "Custom Test" page.
 
-      - default  
+      - `default`  
         Default execution command
 
-      - wndows  
+      - `windows`  
         Execution command for Windows(optional)
 
-
-      - macosx  
+      - `macosx`  
         Execution command for MacOS(optional)
 
-      - linux  
+      - `linux`  
         Execution command for Linux(optional)
 
-### Variables in `test_cmd` string
-
-The following variables in test_cmd string  
-is substituted with the path information of the target file  
-during execution.
-
-| Variable | Descripton                            |
-| -------- | ------------------------------------- |
-| {dir}    | the directory name of the file        |
-| {base}   | the file name excluding the extension |
+      - The following variables in `test_cmd` is substituted  
+        with the path information of the target file  
+        during execution.
+        
+        | Variable | Descripton                            |
+        | -------- | ------------------------------------- |
+        | {dir}    | the directory name of the file        |
+        | {base}   | the file name excluding the extension |
 
 ## Examples of overwriting settings
 

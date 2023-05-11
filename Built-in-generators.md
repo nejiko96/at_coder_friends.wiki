@@ -1,3 +1,5 @@
+# Built-in generators
+
 ## Settings for built-in generators
 
 ### RubyBuiltin

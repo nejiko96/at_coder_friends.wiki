@@ -1,5 +1,5 @@
 
-## Language ID list (2020/06/21)
+# Language ID list (2020/06/21)
 
 | Language ID | Description                      |
 | ----------- | -------------------------------- |

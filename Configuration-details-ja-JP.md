@@ -1,3 +1,5 @@
+# 環境設定の詳細
+
 ## 設定ファイル
 
 AtCoderFriends の動作に関する設定は  
@@ -47,15 +49,15 @@ ext_settings:
 
 ## 設定項目
 
-- user  
+- `user`  
   AtCoderのユーザ名  
   省略した場合、初回のログイン時に入力を求められます
 
-- password  
+- `password`  
   AtCoderのパスワード  
   省略した場合、初回のログイン時に入力を求められます
 
-- generators  
+- `generators`  
   ソースジェネレータのクラス名（リスト形式）
 
   - 組込のジェネレータとして  
@@ -65,7 +67,7 @@ ext_settings:
     対応するプラグインがインストールされていれば利用できます
 
   - 例えば `RubyAlt` というジェネレータを指定した場合、  
-    以下のプラグインを使用します:
+    以下のプラグインが使われます:
     |              |                                                 |
     | ------------ | ----------------------------------------------- |
     | Gem名称      | `at_coder_friends-generator-ruby_alt`           |
@@ -78,47 +80,45 @@ ext_settings:
     クラス名にアンダースコアで始まるサフィックスを付加すると  
     同じジェネレータを設定を変えて複数指定することができます
 
-- generator_settings
+- `generator_settings`
   - _(ジェネレータ名)_  
     ジェネレータ毎の設定  
     詳細は各ジェネレータのマニュアルを参照してください  
     [組込ジェネレータの設定](https://github.com/nejiko96/at_coder_friends/wiki/Built-in-generators)
 
-- ext_settings  
+- `ext_settings`  
   拡張子ごとの設定
 
   - _'ext'_  
     対象となる拡張子
 
-    - submit_lang  
+    - `submit_lang`  
       提出言語の言語ID  
       [言語IDの一覧](https://github.com/nejiko96/at_coder_friends/wiki/Language-id-list)
 
-    - test_cmd  
+    - `test_cmd`  
       テストで使用する実行コマンドの設定  
       未設定の場合、テストはAtCoderの「コードテスト」ページを使用して行われます
 
-      - default  
+      - `default`  
         デフォルトの実行コマンド
 
-      - wndows  
+      - `windows`  
         Windows専用実行コマンド(あれば設定)
 
-      - macosx  
+      - `macosx`  
         MacOS専用実行コマンド(あれば設定)
 
-      - linux  
+      - `linux`  
         Linux専用実行コマンド(あれば設定)
 
-### `test_cmd` 文字列内の変数
+      - `test_cmd` 文字列中の以下の変数には、  
+        実行時に対象ファイルのパス情報が展開されます。
 
-`test_cmd` 文字列中の以下の変数には、  
-実行時に対象ファイルのパス情報が展開されます。
-
-| 変数   | 説明                                 |
-| ------ | ------------------------------------ |
-| {dir}  | ファイルの置かれているディレクトリ名 |
-| {base} | 拡張子を除いたファイル名             |
+        | 変数   | 説明                                 |
+        | ------ | ------------------------------------ |
+        | {dir}  | ファイルの置かれているディレクトリ名 |
+        | {base} | 拡張子を除いたファイル名             |
 
 ## 設定変更の例
 
