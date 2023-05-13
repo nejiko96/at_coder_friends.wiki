@@ -88,3 +88,5 @@
 It is convenient to use AtCoderFriends from Sublime Text plugin.
 
 - [sublime_at_coder_friends](https://github.com/nejiko96/sublime_at_coder_friends)
+
+![Demo](https://user-images.githubusercontent.com/5318128/41357630-8c8bb450-6f61-11e8-9f6b-c0ebc294a4f4.gif)
