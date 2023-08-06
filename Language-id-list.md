@@ -1,5 +1,5 @@
 
-# Language ID list (2020/07/21)
+# Language ID list (2020/08/06)
 | Language ID | Description                                  |
 | ----------- | -------------------------------------------- |
 | 5001        | C++ 20 (gcc 12.2)                            |
@@ -20,7 +20,7 @@
 | 5016        | PHP (php 8.2.8)                              |
 | 5017        | C (gcc 12.2.0)                               |
 | 5018        | Ruby (ruby 3.2.2)                            |
-| 5019        | Crystal (Crystal 1.9.0)                      |
+| 5019        | Crystal (Crystal 1.9.1)                      |
 | 5020        | Brainfuck (bf 20041219)                      |
 | 5021        | F# 7.0 (.NET 7.0.7)                          |
 | 5022        | Julia (Julia 1.9.2)                          |
